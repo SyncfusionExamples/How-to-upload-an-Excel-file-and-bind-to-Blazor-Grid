@@ -11,7 +11,7 @@ This sample demonstrates how to upload an Excel workbook and bind the imported d
 - Imports worksheet records and prepares them for DataGrid binding.
 - Dynamically updates the Syncfusion Blazor DataGrid using uploaded Excel data.
 - Illustrates an Excel-to-DataGrid workflow without requiring a preconfigured database.
-- Includes framework-specific implementations for both .NET 5 and .NET 7 sample projects.
+- Includes framework-specific implementations for .NET 5, .NET 7 and .NET 10 sample projects.
 - Provides a practical example of loading external spreadsheet content into a web-based grid interface.
 - Demonstrates client-side data presentation after successful Excel processing and import.
 
@@ -28,6 +28,7 @@ This sample demonstrates how to upload an Excel workbook and bind the imported d
 2. Open the appropriate solution from either:
    - `net-5.0`
    - `net-7.0`
+   - the repository root (`UploadingExcelFile.slnx`)
 3. Restore all NuGet packages.
 4. Set the corresponding startup project if required.
 5. Build the solution.
@@ -53,6 +54,7 @@ dotnet run
 
 - `net-5.0/` — contains the .NET 5 implementation of the Excel upload and DataGrid binding sample.
 - `net-7.0/` — contains the .NET 7 implementation of the Excel upload and DataGrid binding sample.
+- Repository root — contains the .NET 10 implementation of the Excel upload and DataGrid binding sample.
 - `Pages/` — contains the Blazor page that hosts the file upload workflow and DataGrid rendering logic.
 
 ## Support and Feedback
